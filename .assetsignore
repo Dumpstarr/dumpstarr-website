@@ -2,3 +2,14 @@
 wrangler.toml
 .assetsignore
 scripts
+.github
+.wrangler
+node_modules
+wrangler.json
+wrangler.jsonc
+.gitignore
+.dev.vars
+package.json
+package-lock.json
+README.md
+.DS_Store
